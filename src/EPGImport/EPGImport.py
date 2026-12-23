@@ -2,12 +2,10 @@
 # you can supply a similar interface. See plugin.py and OfflineImport.py for
 # the contract.
 
-from __future__ import absolute_import, print_function
 
 import gzip
 import random
 import time
-import six
 from datetime import datetime
 from os import unlink, symlink, statvfs
 from os.path import splitext, join, exists, getsize, split
@@ -85,7 +83,7 @@ def bigStorage(minFree, default, *candidates):
 			return default
 	except Exception as e:
 		print("[EPGImport] Failed to stat %s:" % default, e, file=log)
-	mounts = open("/proc/mounts", "rb").readlines()
+	mounts = open("/proc/mounts", "r").readlines()
 	# format: device mountpoint fstype options #
 	mountpoints = [x.split(" ", 2)[1] for x in mounts]
 	for candidate in candidates:
@@ -138,9 +136,9 @@ class EPGImport:
 
 	def checkValidServer(self, serverurl):
 		print("[EPGImport] checkValidServer serverurl %s" % serverurl, file=log)
+		if isinstance(serverurl, bytes):
+			serverurl = serverurl.decode("utf-8")
 		dirname, filename = split(serverurl)
-		if six.PY3:
-			dirname = dirname.decode()
 		FullString = dirname + "/" + CheckFile
 		req = build_opener()
 		req.addheaders = [("User-Agent", "Twisted Client")]
@@ -166,10 +164,7 @@ class EPGImport:
 				dlderror = 1
 
 			if not dlderror:
-				if six.PY3:
-					LastTime = response.read().decode().strip("\n")
-				else:
-					LastTime = response.read().strip("\n")
+				LastTime = response.read().decode("utf-8").strip("\n")
 				try:
 					FileDate = datetime.strptime(LastTime, date_format)
 				except ValueError:
