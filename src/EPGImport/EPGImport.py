@@ -14,15 +14,10 @@ from twisted.internet import reactor, ssl, threads
 from twisted.internet._sslverify import ClientTLSOptions
 from treq import collect, get
 
-try:  # python3
-	from http.client import HTTPException
-	from urllib.error import HTTPError, URLError
-	from urllib.parse import urlparse
-	from urllib.request import build_opener
-except:  # python2
-	from httplib import HTTPException
-	from urllib2 import build_opener, HTTPError, URLError
-	from urlparse import urlparse
+from http.client import HTTPException
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlparse
+from urllib.request import build_opener
 
 from . import log
 
