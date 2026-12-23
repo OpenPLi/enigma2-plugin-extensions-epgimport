@@ -5,7 +5,6 @@
 # print("Some text", file=log)
 # because the log unit looks enough like a file!
 
-from __future__ import absolute_import
 
 import sys
 import threading
