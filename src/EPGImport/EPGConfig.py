@@ -1,5 +1,4 @@
 # -*- coding: UTF-8 -*-
-from __future__ import absolute_import, print_function
 
 from gzip import GzipFile
 from io import BytesIO

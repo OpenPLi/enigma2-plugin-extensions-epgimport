@@ -1,6 +1,4 @@
-from __future__ import absolute_import, print_function
 
-import six
 import calendar
 import time
 from xml.etree.cElementTree import iterparse
@@ -57,7 +55,7 @@ def get_xml_string(elem, name):
 		r"&#91;": r"[",
 		r"&#93;": r"]",
 	})
-	return six.ensure_str(r)
+	return r
 
 
 def get_xml_rating_string(elem):
@@ -70,7 +68,7 @@ def get_xml_rating_string(elem):
 					r = txt
 	except Exception as e:
 		print("[XMLTVConverter] get_xml_rating_string error:", e)
-	return six.ensure_str(r)
+	return r
 
 
 def enumerateProgrammes(fp):

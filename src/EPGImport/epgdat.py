@@ -2,7 +2,6 @@
 # Heavily modified by MiLo http://www.sat4all.com/
 # Lots of stuff removed that i did not need.
 
-from __future__ import absolute_import, print_function
 
 import os
 import struct
