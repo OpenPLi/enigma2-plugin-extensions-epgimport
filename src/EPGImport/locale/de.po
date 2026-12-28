@@ -7,18 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plugins 0.0.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-05 09:54+0100\n"
-"PO-Revision-Date: 2016-04-09 19:09+0200\n"
-"Last-Translator: edcrane\n"
+"POT-Creation-Date: 2026-12-28 10:27+0100\n"
+"PO-Revision-Date: 2026-12-28 08:35+0000\n"
+"Last-Translator: Stan\n"
 "Language-Team: none\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 1.8.7\n"
+"X-Generator: Poedit 3.10\n"
 
-#: ../plugin.py:741
+#: ../plugin.py:740
 msgid ""
 "\n"
 "Import of epg data will start.\n"
@@ -26,142 +26,137 @@ msgid ""
 "Is this ok?"
 msgstr ""
 "\n"
-"EPG-Import wird gestartet, dies\n"
-"wird bis zu einigen Minuten dauern.\n"
-"Ist das OK?"
+"Der EPG-Import wird gestartet.\n"
+"Dies kann einige Minuten dauern.\n"
+"Fortfahren?"
 
-#: ../plugin.py:740
+#: ../plugin.py:739
 msgid " events\n"
 msgstr " Ereignisse\n"
 
-#: ../filtersServices.py:151
+#: ../filtersServices.py:150
 msgid "Add Channel"
 msgstr "Sender hinzufügen"
 
-#: ../filtersServices.py:150
+#: ../filtersServices.py:149
 msgid "Add Provider"
-msgstr "Senderkette hinzufügen"
+msgstr "Anbieter hinzufügen"
 
-#: ../filtersServices.py:261
+#: ../filtersServices.py:260
 msgid "All services provider"
-msgstr "Alle Senderketten"
+msgstr "Alle Services des Anbieters"
 
-#: ../plugin.py:362
+#: ../plugin.py:361
 msgid "Also apply \"channel id\" filtering on custom.channels.xml"
-msgstr ""
+msgstr "'channel id' Filter anwenden"
 
-#: ../plugin.py:1138
+#: ../plugin.py:1137
 msgid "Automated EPG Importer"
 msgstr "Automatisierter EPG-Import"
 
-#: ../plugin.py:346
+#: ../plugin.py:345
 msgid "Automatic import EPG"
 msgstr "EPG automatisch importieren"
 
-#: ../plugin.py:347
+#: ../plugin.py:346
 msgid "Automatic start time"
 msgstr "Startzeit"
 
-#: ../plugin.py:313 ../plugin.py:569 ../plugin.py:648
+#: ../plugin.py:312 ../plugin.py:568 ../plugin.py:647
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: ../filtersServices.py:253
+#: ../filtersServices.py:252
 msgid "Channel Selection"
 msgstr "Kanalauswahl"
 
-#: ../plugin.py:351
+#: ../plugin.py:350
 msgid "Choice days for start import"
 msgstr "Nur an bestimmten Tagen importieren"
 
-#: ../plugin.py:348
+#: ../plugin.py:347
 msgid "Choose the action to perform when the box is in deep standby and the automatic EPG update should normally start."
-msgstr ""
+msgstr "Verhalten des Receivers, wenn er zum geplanten EPG-Import im Deep-Stand-by ist"
 
-#: ../plugin.py:692
+#: ../plugin.py:691
 msgid "Clear"
 msgstr "Löschen"
 
-#: ../plugin.py:361
+#: ../plugin.py:360
 msgid "Clearing current EPG before import"
-msgstr "EPG vor dem Import löschen"
+msgstr "EPG-Daten vor dem Importieren löschen"
 
-#: ../plugin.py:355
+#: ../plugin.py:354
 msgid "Consider setting \"Days Profile\""
 msgstr "Ausgewählte Tage berücksichtigen"
 
-#: ../plugin.py:643
+#: ../plugin.py:642
 msgid "Days Profile"
 msgstr "Import an bestimmten Tagen"
 
-#: ../plugin.py:359
+#: ../plugin.py:358
 msgid "Define the number of days that you want to get the full EPG data, reducing this number can help you to save memory usage on your box. But you are also limited with the EPG provider available data. You will not have 15 days EPG if it only provide 7 days data."
-msgstr ""
+msgstr "Anzahl der Tage, für die auch die erweiterte Sendungsbeschreibung geladen werden soll. Kleinere Werte entlasten den Arbeitsspeicher."
 
-#: ../filtersServices.py:228
+#: ../filtersServices.py:227
 msgid "Delete all"
 msgstr "Alle löschen"
 
-#: ../filtersServices.py:227
+#: ../filtersServices.py:226
 msgid "Delete selected"
 msgstr "Ausgewählte löschen"
 
-#: ../plugin.py:357
+#: ../plugin.py:356
 msgid "Display a shortcut \"EPG import now\" in the extension menu. This menu entry will immediately start the EPG update process when selected."
-msgstr ""
+msgstr "Ermöglicht es, den konfigurierten Import über das Erweiterungsmenü zu starten."
 
-#: ../plugin.py:358
+#: ../plugin.py:357
 msgid "Display a shortcut \"EPG import\" in your STB epg menu screen. This allows you to access the configuration."
-msgstr ""
+msgstr "Ermöglicht es, das Plugin über das EPG-Menü zu starten."
 
-#: ../plugin.py:1123 ../plugin.py:1146
-#, fuzzy
+#: ../plugin.py:1122 ../plugin.py:1145
 msgid "EPG Import"
-msgstr "EPG-Importer"
+msgstr "EPG-Import"
 
-#: ../plugin.py:310
+#: ../plugin.py:309
 msgid "EPG Import Configuration"
-msgstr "EPG-Import-Konfiguration"
+msgstr "EPG-Import Konfiguration"
 
-#: ../plugin.py:691
+#: ../plugin.py:690
 msgid "EPG Import Log"
-msgstr "EPG-Import-Log"
+msgstr "EPG-Import Log"
 
-#: ../plugin.py:568
+#: ../plugin.py:567
 msgid "EPG Import Sources"
-msgstr "EPG-Import-Quellen"
+msgstr "EPG-Import Quellen"
 
-#: ../plugin.py:790
+#: ../plugin.py:789
 #, python-format
 msgid "EPG Import finished, %d events"
 msgstr "EPG-Import abgeschlossen, %d Ereignisse"
 
-#: ../plugin.py:1140
-#, fuzzy
+#: ../plugin.py:1139
 msgid "EPG import now"
-msgstr "EPG-Import-Log"
+msgstr "EPG-Import starten"
 
-#: ../plugin.py:486
+#: ../plugin.py:485
 msgid ""
 "EPGImport\n"
 "Import of epg data is still in progress. Please wait."
-msgstr ""
-"EPGImport\n"
-"Import der EPG-Daten läuft noch. Bitte warten."
+msgstr "Import der EPG-Daten läuft noch. Bitte warten..."
 
-#: ../plugin.py:502
+#: ../plugin.py:501
 msgid ""
 "EPGImport\n"
 "Import of epg data will start.\n"
 "This may take a few minutes.\n"
 "Is this ok?"
 msgstr ""
-"EPGImport\n"
-"EPG-Import wird gestartet, dies\n"
-"wird bis zu einigen Minuten dauern.\n"
-"Ist das OK?"
+"Der EPG-Import wird gestartet.\n"
+"Dies kann einige Minuten dauern.\n"
+"Fortfahren?"
 
-#: ../plugin.py:514
+#: ../plugin.py:513
 msgid ""
 "EPGImport Plugin\n"
 "Failed to start:\n"
@@ -169,42 +164,44 @@ msgstr ""
 "EPGImport Plugin\n"
 "Nicht gestartet:\n"
 
-#: ../plugin.py:364
-msgid "Enter shell command name."
-msgstr ""
-
 #: ../plugin.py:363
-msgid "Execute shell command before import EPG"
-msgstr ""
+msgid "Enter shell command name."
+msgstr "Name des Shell-Scripts, das unmittelbar vor dem Importieren ausgeführt werden soll."
 
-#: ../plugin.py:335
+#: ../plugin.py:362
+msgid "Execute shell command before import EPG"
+msgstr "Ein Shell-Script vor dem Importieren ausführen"
+
+#: ../plugin.py:334
 #, python-format
 msgid ""
 "Filtering: %s\n"
 "Please wait!"
 msgstr ""
+"Daten werden gefiltert: %s\n"
+"Bitte warten..."
 
-#: ../plugin.py:94
+#: ../plugin.py:93
 msgid "Friday"
 msgstr "Freitag"
 
-#: ../plugin.py:366
+#: ../plugin.py:365
 msgid "Hours after which the import is repeated"
-msgstr ""
+msgstr "Nach wievielen Stunden erneut importieren"
 
-#: ../plugin.py:532
+#: ../plugin.py:531
 msgid "Ignore services list"
-msgstr "Liste der zu überspringenden Sender"
+msgstr "Ignore-Liste"
 
-#: ../filtersServices.py:165
+#: ../filtersServices.py:164
 msgid "Ignore services list(press OK to save)"
-msgstr "Liste der zu überspringenden Sender (OK zum Speichern)"
+msgstr "Ignore-Liste (OK zum Speichern)"
 
-#: ../plugin.py:592
+#: ../plugin.py:591
 msgid "Import current source"
 msgstr "Aktuelle Quelle importieren"
 
-#: ../plugin.py:336
+#: ../plugin.py:335
 #, python-format
 msgid ""
 "Importing: %s\n"
@@ -213,205 +210,203 @@ msgstr ""
 "Importiere: %s\n"
 "%s Ereignisse"
 
-#: ../plugin.py:740
+#: ../plugin.py:739
 msgid "Last import: "
 msgstr "Letzter Import: "
 
-#: ../plugin.py:481
+#: ../plugin.py:480
 #, python-format
 msgid "Last import: %s events"
 msgstr "Letzter Import: %s Ereignisse"
 
-#: ../plugin.py:477
+#: ../plugin.py:476
 #, python-format
 msgid "Last: %s %s, %d events"
-msgstr "Letzte: %s %s, %d Ereignisse"
-
-#: ../plugin.py:354
-msgid "Load EPG"
-msgstr ""
+msgstr "Letzter Import: %s %s, %d Ereignisse"
 
 #: ../plugin.py:353
+msgid "Load EPG"
+msgstr "EPG Lade-Modus"
+
+#: ../plugin.py:352
 msgid "Load EPG only services in bouquets"
 msgstr "EPG nur für Sender aus Favoritenlisten aktualisieren"
 
-#: ../plugin.py:359
+#: ../plugin.py:358
 msgid "Load long descriptions up to X days"
-msgstr "Lade lange Beschreibungen bis zu X Tage"
+msgstr "Lange Sendungsbeschreibung laden (Tage)"
 
-#: ../plugin.py:315
+#: ../plugin.py:314
 msgid "Manual"
 msgstr "Manuell"
 
-#: ../plugin.py:90
+#: ../plugin.py:89
 msgid "Monday"
 msgstr "Montag"
 
-#: ../plugin.py:497
+#: ../plugin.py:496
 msgid "No active EPG sources found, nothing to do"
-msgstr "Keine aktiven EPG-Quellen gefunden, nichts zu tun"
+msgstr "Keine EPG-Quelle!"
 
-#: ../plugin.py:366
+#: ../plugin.py:365
 msgid "Number of hours (1-23, or 0 for no repeat) after which the import is repeated. This value is not saved and will be reset when the GUI restarts."
-msgstr ""
+msgstr "Anzahl der Stunden (01-23) nach denen der EPG-Import wiederholt wird. Dieser Wert wird nicht gespeichert und wird bei einem GUI-Neustart auf 00 zurück gesetzt."
 
-#: ../plugin.py:82
+#: ../plugin.py:81
 msgid "Press OK"
 msgstr "OK drücken"
 
-#: ../filtersServices.py:194
+#: ../filtersServices.py:193
 msgid "Really delete all list?"
 msgstr "Wirklich die gesamte Liste löschen?"
 
-#: ../plugin.py:349
+#: ../plugin.py:348
 msgid "Return to deep standby after import"
-msgstr "Nach Import in den Tiefschlaf zurückkehren"
+msgstr "Nach Importieren zurück in Deep-Stand-by"
 
-#: ../plugin.py:360
+#: ../plugin.py:359
 msgid "Run AutoTimer after import"
 msgstr "Nach Import AutoTimer starten"
 
-#: ../plugin.py:95
+#: ../plugin.py:94
 msgid "Saturday"
 msgstr "Samstag"
 
-#: ../plugin.py:314 ../plugin.py:570 ../plugin.py:649 ../plugin.py:695
+#: ../plugin.py:313 ../plugin.py:569 ../plugin.py:648 ../plugin.py:694
 msgid "Save"
 msgstr "Sichern"
 
-#: ../plugin.py:533 ../filtersServices.py:280
+#: ../plugin.py:532 ../filtersServices.py:279
 msgid "Select action"
 msgstr "Aktion auswählen"
 
-#: ../plugin.py:354
+#: ../plugin.py:353
 msgid "Select load EPG mode for services."
-msgstr ""
+msgstr "Auswahl, im welchem Modus der EPG importiert werden soll. Optional kann der EPG auch ausschließlich für IPTV-Kanäle geladen werden."
 
-#: ../plugin.py:427
+#: ../plugin.py:426
 msgid "Settings saved successfully !"
-msgstr ""
+msgstr "Einstellungen gespeichert!"
 
-#: ../plugin.py:364
+#: ../plugin.py:363
 msgid "Shell command name"
-msgstr ""
+msgstr "Name des Scripts"
+
+#: ../plugin.py:356
+msgid "Show \"EPG import now\" in extensions"
+msgstr "\"EPG-Import starten\" im Erweiterungsmenü anzeigen"
 
 #: ../plugin.py:357
-msgid "Show \"EPG import now\" in extensions"
-msgstr "\"EPG-Import\" unter Erweiterungen anzeigen"
-
-#: ../plugin.py:358
-#, fuzzy
 msgid "Show \"EPG import\" in epg menu"
-msgstr "\"EPG-Importer\" im EPG anzeigen"
+msgstr "\"EPG-Import\" im EPG-Menü anzeigen"
 
-#: ../plugin.py:530
+#: ../plugin.py:529
 msgid "Show log"
 msgstr "Log anzeigen"
 
-#: ../plugin.py:356
+#: ../plugin.py:355
 msgid "Skip import on restart GUI"
 msgstr "Import bei GUI-Neustart überspringen"
 
-#: ../plugin.py:316
+#: ../plugin.py:315
 msgid "Sources"
 msgstr "Quellen"
 
-#: ../plugin.py:352
+#: ../plugin.py:351
 msgid "Specify in which case the EPG must be automatically updated after the box has booted."
-msgstr ""
+msgstr "Definiert, ob und in welchem Fall ein EPG-Import erfolgen soll, wenn der Receiver startet."
 
-#: ../plugin.py:347
+#: ../plugin.py:346
 msgid "Specify the time for the automatic EPG update."
-msgstr ""
+msgstr "Die gewünschte Uhrzeit für den automatischen EPG-Import"
 
-#: ../plugin.py:350
+#: ../plugin.py:349
 msgid "Standby at startup"
-msgstr "Standby beim Start"
+msgstr "Stand-by nach dem Starten"
 
-#: ../plugin.py:352
+#: ../plugin.py:351
 msgid "Start import after booting up"
 msgstr "Import nach dem Booten starten"
 
-#: ../plugin.py:365
-#, fuzzy
+#: ../plugin.py:364
 msgid "Start import after resuming from standby mode."
-msgstr "Import nach dem Booten starten"
+msgstr "Bei \"Ja\" erfolgt der Import jedesmal, wenn der Receiver aus dem Stand-by eingeschaltet wird."
 
-#: ../plugin.py:365
-#, fuzzy
+#: ../plugin.py:364
 msgid "Start import after standby"
-msgstr "Import nach dem Booten starten"
+msgstr "Import nach Einschalten aus dem Stand-by starten"
 
-#: ../plugin.py:96
+#: ../plugin.py:95
 msgid "Sunday"
 msgstr "Sonntag"
 
-#: ../plugin.py:350
+#: ../plugin.py:349
 msgid "The waked up box will be turned into standby after automatic EPG import wake up."
-msgstr ""
-
-#: ../plugin.py:362
-msgid "This is for advanced users that are using the channel id filtering feature. If enabled, the filter rules defined into /etc/epgimport/channel_id_filter.conf will also be applied on your /etc/epgimport/custom.channels.xml file."
-msgstr ""
+msgstr "Konfiguriert, ob der Receiver nach dem Starten in den Stand-by-Modus gehen soll."
 
 #: ../plugin.py:361
+msgid "This is for advanced users that are using the channel id filtering feature. If enabled, the filter rules defined into /etc/epgimport/channel_id_filter.conf will also be applied on your /etc/epgimport/custom.channels.xml file."
+msgstr ""
+"Wenn aktiviert, werden Filterregeln aus '/etc/epgimport/channel_id_filter.conf' auf die benutzerdefinierte Kanalliste '/etc/epgimport/custom.channels.xml' angewendet.\n"
+"- Für erfahrene Benutzer -"
+
+#: ../plugin.py:360
 msgid "This will clear the current EPG data in memory before updating the EPG data. This allows you to always have a clean new EPG with the latest EPG data, for example in case of program changes between refresh, otherwise EPG data are cumulative."
-msgstr ""
+msgstr "Damit werden vor jedem Import alle EPG-Daten aus dem Speicher gelöscht."
 
-#: ../plugin.py:349
+#: ../plugin.py:348
 msgid "This will turn back waked up box into deep-standby after automatic EPG import."
-msgstr ""
+msgstr "Konfiguriert, ob der Receiver nach dem Importieren wieder in den Deep-Stand-by gehen soll."
 
-#: ../plugin.py:93
+#: ../plugin.py:92
 msgid "Thursday"
 msgstr "Donnerstag"
 
-#: ../plugin.py:353
+#: ../plugin.py:352
 msgid "To save memory you can decide to only load EPG data for the services that you have in your bouquet files."
-msgstr ""
+msgstr "Um weniger Arbeitsspeicher zu verbrauchen, kann der EPG auf die Kanäle in den Favoritenlisten beschränkt werden."
 
-#: ../plugin.py:91
+#: ../plugin.py:90
 msgid "Tuesday"
 msgstr "Dienstag"
 
-#: ../plugin.py:92
+#: ../plugin.py:91
 msgid "Wednesday"
 msgstr "Mittwoch"
 
-#: ../plugin.py:346
+#: ../plugin.py:345
 msgid "When enabled, it allows you to schedule an automatic EPG update at the given days and time."
-msgstr ""
+msgstr "Wenn diese Funktion aktiviert ist, kann ein automatischer Import für bestimmte Tage und Uhrzeiten geplant werden."
 
-#: ../plugin.py:363
+#: ../plugin.py:362
 msgid "When enabled, then you can run the desired script before starting the import, after which the import of the EPG will begin."
-msgstr ""
+msgstr "Option, ob vor dem Importieren ein Script ausgeführt werden soll."
 
-#: ../plugin.py:348
+#: ../plugin.py:347
 msgid "When in deep standby"
-msgstr "Wenn ausgeschaltet"
+msgstr "Wenn im Deep-Stand-by"
+
+#: ../plugin.py:354
+msgid "When you decide to import the EPG after the box booted mention if the \"days profile\" must be take into consideration or not."
+msgstr "Spezifiziert, ob die Aktion auf die konfigurierten Wochentage beschränkt werden soll."
 
 #: ../plugin.py:355
-msgid "When you decide to import the EPG after the box booted mention if the \"days profile\" must be take into consideration or not."
-msgstr ""
-
-#: ../plugin.py:356
 msgid "When you restart the GUI you can decide to skip or not the EPG data import."
-msgstr ""
+msgstr "Spezifiziert, ob bei GUI-Neustart der Import übersprungen werden soll."
 
-#: ../plugin.py:718
-#, fuzzy
+#: ../plugin.py:717
 msgid "Write to /tmp/epgimport.log"
-msgstr "Nach /tmp/EPGimport.log schreiben"
+msgstr "In /tmp/EPGimport.log schreiben"
 
-#: ../plugin.py:351
+#: ../plugin.py:350
 msgid "You can select the day(s) when the EPG update must be performed."
-msgstr ""
+msgstr "Hier können die Wochentage bestimmt werden, an denen der Import erfolgen soll."
 
-#: ../plugin.py:360
+#: ../plugin.py:359
 msgid "You can start automatically the plugin AutoTimer after the EPG data update to have it refreshing its scheduling after EPG data refresh."
-msgstr ""
+msgstr "Startet nach dem Importieren automatisch das Auto-Timer Plugin, um die Programmierung zu aktualisieren."
 
-#: ../plugin.py:663
+#: ../plugin.py:662
 msgid ""
 "You may not use this settings!\n"
 "At least one day a week should be included!"
@@ -419,7 +414,7 @@ msgstr ""
 "Sie können diese Einstellung nicht nutzen!\n"
 "Mindestens ein Tag muß ausgewählt sein!"
 
-#: ../plugin.py:790
+#: ../plugin.py:789
 msgid ""
 "You must restart Enigma2 to load the EPG data,\n"
 "is this OK?"
@@ -427,39 +422,38 @@ msgstr ""
 "Sie müssen Enigma2 neu starten, um die EPG-Daten zu laden\n"
 "Ist das ok?"
 
-#: ../plugin.py:68
-#, fuzzy
-msgid "all channels"
-msgstr "Sender hinzufügen"
-
-#: ../plugin.py:52
-msgid "always"
-msgstr "immer"
-
-#: ../plugin.py:66
-msgid "checking service reference(default)"
-msgstr ""
-
-#: ../plugin.py:55
-msgid "never"
-msgstr "niemals"
-
 #: ../plugin.py:67
-msgid "only IPTV channels"
-msgstr ""
+msgid "all channels"
+msgstr "Sonder-Modus (name space)"
+
+#: ../plugin.py:51
+msgid "always"
+msgstr "Ja"
+
+#: ../plugin.py:65
+msgid "checking service reference(default)"
+msgstr "Standard-Modus (service ref)"
 
 #: ../plugin.py:54
+msgid "never"
+msgstr "Nein"
+
+#: ../plugin.py:66
+msgid "only IPTV channels"
+msgstr "nur IPTV"
+
+#: ../plugin.py:53
 msgid "only automatic boot"
 msgstr "Nur bei automatischem Neustart"
 
-#: ../plugin.py:53
+#: ../plugin.py:52
 msgid "only manual boot"
 msgstr "Nur bei manuellem Neustart"
 
-#: ../plugin.py:63
+#: ../plugin.py:62
 msgid "skip the import"
 msgstr "Import überspringen"
 
-#: ../plugin.py:62
+#: ../plugin.py:61
 msgid "wake up and import"
 msgstr "Aufwachen und importieren"
