@@ -44,7 +44,7 @@ languages=($(ls *.po | $localgsed 's/\.po//'))
 #
 
 printf "Creating temporary file $PluginName-py.pot\n"
-find .. -name "*.py" -exec xgettext --no-wrap -L Python --from-code=UTF-8 -kpgettext:1c,2 --add-comments="TRANSLATORS:" -d $PluginName -s -o $PluginName-py.pot {} \+
+find .. -name "*.py" -exec xgettext --no-wrap -L Python --from-code=UTF-8 -kpgettext:1c,2 --add-comments="TRANSLATORS:" -d $PluginName -o $PluginName-py.pot {} \+
 $localgsed --in-place $PluginName-py.pot --expression=s/CHARSET/UTF-8/
 printf "Creating temporary file $PluginName-xml.pot\n"
 find .. -name "*.xml" -exec python xml2po.py {} \+ > $PluginName-xml.pot
@@ -55,7 +55,7 @@ IFS=" "
 for lang in "${languages[@]}" ; do
 	if [ -f $lang.po ]; then
 		printf "Updating existing translation file %s.po\n" $lang
-		msgmerge --backup=none --no-wrap -s -U $lang.po $PluginName.pot && touch $lang.po
+		msgmerge --backup=none --no-wrap -U $lang.po $PluginName.pot && touch $lang.po
 		msgattrib --no-wrap --no-obsolete $lang.po -o $lang.po
 		msgfmt -o $lang.mo $lang.po
 	else \
